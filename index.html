@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClimaOn</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    
+    <header>
+        <h1>ClimaOn<h1>
+        <p>Posso sair de casa agora?</p>
+    </header>
+
+    <main>
+        <section class="card">
+        <h2>Planeje sua saida</h2>
+        <p>Informe sua cidade e seus horários.</p>
+
+        <!-- Campo para informar a cidade -->
+        <form id="Formulario">
+            <label for="cidade">Cidade:</label>
+            <input type="text" id="cidade"
+                placeholder="Digite sua cidade" required>
+
+            <!-- Campo para informar o horário de saída -->
+            <label for="saida">Horário de saida:</label>
+            <input type="time" id="saida" required>
+
+            <!-- Campo para informar o horário de retorno -->
+            <label for="retorno">Horário de retorno:</label>
+            <input type="time" id="retorno" required>
+
+            <!-- Botão que envia os dados do formulário -->
+            <button type="submit">Verificar período</button>
+            </form>
+
+            <!-- Espaço onde o JavaScript vai mostrar mensagens -->
+            <p id="mensagem" aria-live="polite"></p>
+
+        </section>
+
+        <!-- Área que apresenta as informações do clima -->
+         <section class="informacoes-clima">
+
+    <!-- Primeira caixa: temperatura -->
+    <div class="clima-box">
+        <h3>🌡️ Temperatura</h3>
+        <p id="temperatura">-- °C</p>
+    </div>
+
+    <!-- Segunda caixa: sensação térmica -->
+    <div class="clima-box">
+        <h3>☀️ Sensação térmica</h3>
+        <p id="sensacao">-- °C</p>
+    </div>
+
+    <!-- Terceira caixa: umidade -->
+    <div class="clima-box">
+        <h3>💧 Umidade</h3>
+        <p id="umidade">-- %</p>
+    </div>
+
+    <!-- Quarta caixa: vento -->
+    <div class="clima-box">
+        <h3>💨 Vento</h3>
+        <p id="vento">-- km/h</p>
+    </div>
+
+</section>
+    </main>
+
+</body>
+</html>

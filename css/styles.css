@@ -1,0 +1,180 @@
+/* aplica essas configurações em todos os elementos */
+
+* {
+    box-sizing: border-box;
+}
+
+/* fundo principal */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #243447;
+    min-height: 100vh;
+
+    background: linear-gradient(
+        180deg,
+        #87ceeb,
+        #dceefa,
+        #f0f5f9
+    );
+}
+
+/* Cabeçalho do site */
+header {
+
+    /* Coloca a imagem do céu salva na pasta img */
+    background-image: url("../img/ceu.jpeg");
+
+    /* Faz a imagem preencher todo o cabeçalho */
+    background-size: cover;
+
+    /* Centraliza a imagem */
+    background-position: center;
+
+    /* Impede que a imagem fique repetida */
+    background-repeat: no-repeat;
+
+    /* Cor dos textos do cabeçalho */
+    color: #ffffff;
+
+    /* Centraliza o título e a frase */
+    text-align: center;
+
+    /* Espaçamento interno */
+    padding: 55px 15px;
+
+    /* Altura mínima do cabeçalho */
+    min-height: 300px;
+}
+
+/* Sombra do título ClimaOn */
+header h1 {
+    text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.8);
+}
+
+/* Sombra da frase principal */
+header p {
+    font-size: 23px;
+    font-weight: bold;
+    text-shadow: 2px 3px 6px rgba(0, 0, 0, 0.9);
+}
+
+/* Área principal do site */
+main {
+    display: flex;
+
+    /* Coloca o formulário e as caixas um abaixo do outro */
+    flex-direction: column;
+
+    /* Centraliza os elementos */
+    align-items: center;
+
+    padding: 30px 15px;
+    width: 100%;
+}
+
+/* Cartão do formulário com transparência */
+.card {
+    background-color: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    width: 100%;
+    max-width: 500px;
+    padding: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7);
+}
+
+/* Formulário */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Campos de preenchimento */
+input:focus {
+    outline: none;
+    border-color: #176b87;
+    box-shadow: 0 0 5px #176b8750;
+}
+
+/* Botão */
+button {
+    background-color: #176b87;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    }
+
+/* Efeito ao passar o mouse*/
+button:hover {
+    background-color: #10546b;
+    transform: translateY(-2px);
+}
+
+/* Mensagem do JavaScript*/
+#mensagem {
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+/* rodape*/
+footer {
+    text-align: center;
+    padding: 15px;
+}
+
+/* Adaptação para celulares */
+@media (max-width: 600px) {
+
+    header {
+        padding: 25px 12px;
+    }
+   
+   header h1 {
+        font-size: 25px;
+    }
+
+    header p {
+        font-size: 19px;
+    }
+
+    main {
+        padding: 20px 12px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+}
+
+/* Organiza as quatro caixas do clima */
+.informacoes-clima {
+    display: grid;
+
+    /* Duas caixas por linha */
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    /* Espaço entre as caixas */
+    gap: 20px;
+
+    width: 100%;
+    max-width: 700px;
+    margin: 25px auto;
+}
+
+/* Aparência de cada caixa */
+.clima-box {
+    background-color: rgba(255, 255, 255, 0.80);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px #00000015;
+}
